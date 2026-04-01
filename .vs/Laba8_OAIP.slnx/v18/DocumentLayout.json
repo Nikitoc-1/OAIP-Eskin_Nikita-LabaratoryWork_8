@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u0438\u043A\u0438\u0442\u0430\\source\\repos\\Laba8_OAIP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE575D79-5BD9-65EE-952C-4EE280DFA8A1}|Laba8_OAIP\\Laba8_OAIP.csproj|c:\\users\\\u043D\u0438\u043A\u0438\u0442\u0430\\source\\repos\\laba8_oaip\\laba8_oaip\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE575D79-5BD9-65EE-952C-4EE280DFA8A1}|Laba8_OAIP\\Laba8_OAIP.csproj|solutionrelative:laba8_oaip\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE575D79-5BD9-65EE-952C-4EE280DFA8A1}|Laba8_OAIP\\Laba8_OAIP.csproj|c:\\users\\\u043D\u0438\u043A\u0438\u0442\u0430\\source\\repos\\laba8_oaip\\laba8_oaip\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AE575D79-5BD9-65EE-952C-4EE280DFA8A1}|Laba8_OAIP\\Laba8_OAIP.csproj|solutionrelative:laba8_oaip\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u0438\u0442\u0430\\source\\repos\\Laba8_OAIP\\Laba8_OAIP\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Laba8_OAIP\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u0438\u0442\u0430\\source\\repos\\Laba8_OAIP\\Laba8_OAIP\\MainWindow.xaml",
+              "RelativeToolTip": "Laba8_OAIP\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:53:26.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0438\u043A\u0438\u0442\u0430\\source\\repos\\Laba8_OAIP\\Laba8_OAIP\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Laba8_OAIP\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0438\u043A\u0438\u0442\u0430\\source\\repos\\Laba8_OAIP\\Laba8_OAIP\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Laba8_OAIP\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:53:24.817Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
